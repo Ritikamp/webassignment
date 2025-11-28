@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>YOUR NAME — Resume</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- Google fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome for icons -->
+  <script src="https://kit.fontawesome.com/yourkitid.js" crossorigin="anonymous"></script>
+  <!-- jQuery (CDN) -->
+  <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">YOUR NAME</a>
+      <nav class="nav" id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="resume.html">Resume</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-left">
+        <h1>Hi, I'm <span class="accent">YOUR NAME</span></h1>
+        <p class="lead">A short one-line bio — e.g., Computer Science student | Web Developer | Interested in ML & IoT</p>
+        <div class="hero-cta">
+          <a class="btn" href="resume.html">View Resume</a>
+          <a class="btn outline" href="projects.html">My Projects</a>
+        </div>
+        <ul class="meta-list">
+          <li><strong>Email:</strong> <a href="mailto:youremail@example.com">youremail@example.com</a></li>
+          <li><strong>Location:</strong> City, Country</li>
+          <li><strong>Phone:</strong> +91-XXXXXXXXXX</li>
+        </ul>
+      </div>
+      <div class="hero-right">
+        <div class="profile-card">
+          <!-- Replace with your photo -->
+          <img src="https://via.placeholder.com/240x240.png?text=Your+Photo" alt="Your photo">
+          <div class="card-body">
+            <h3>Skills</h3>
+            <p>HTML • CSS • JavaScript • jQuery • C • SQL • Python</p>
+            <a class="btn small" href="resume.html#skills">See full skills</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="summary container">
+      <h2>About Me</h2>
+      <p>I build clean, responsive web interfaces and enjoy solving algorithmic problems. Currently working on a Smart Autonomous Grocery Assistant project for the elderly (mini project).</p>
+    </section>
+
+    <section class="quick-links container">
+      <article>
+        <h3>Education</h3>
+        <p>B.Tech — Computer Science (4th Semester) — Your University</p>
+      </article>
+      <article>
+        <h3>Availability</h3>
+        <p>Open for internships & part-time web development</p>
+      </article>
+      <article>
+        <h3>Host</h3>
+        <p>Hosted on GitHub Pages (instructions in README)</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> YOUR NAME — <a href="resume.html">Resume</a> | <a href="contact.html">Contact</a></p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

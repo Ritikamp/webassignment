@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Resume — YOUR NAME</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">YOUR NAME</a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="resume.html" class="active">Resume</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="resume-top">
+      <h1>YOUR NAME</h1>
+      <p class="muted">Computer Science • Web Developer • Problem Solver</p>
+      <div class="resume-actions">
+        <a class="btn" href="YOUR_CV.pdf" download>Download PDF</a>
+        <a class="btn outline" href="contact.html">Contact Me</a>
+      </div>
+    </section>
+
+    <section id="bio" class="resume-section">
+      <h2>Bio / Objective</h2>
+      <p>Concise objective: Seeking internship/role in web development & software engineering where I can apply my skills in front-end development and algorithms.</p>
+    </section>
+
+    <section id="education" class="resume-section">
+      <h2>Education</h2>
+      <div class="two-col">
+        <div>
+          <h3>B.Tech — Computer Science</h3>
+          <p><strong>University Name</strong> — Year range (e.g., 2023–2027)</p>
+        </div>
+        <div>
+          <h3>12th & 10th</h3>
+          <p>School / Board details — Year</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="resume-section">
+      <h2>Experience / Internships</h2>
+      <div class="exp-item">
+        <h4>Project: Smart Autonomous Grocery Assistant</h4>
+        <p>Short description: A system to help elderly people identify groceries, manage lists and provide suggestions using sensors and a web interface.</p>
+      </div>
+      <!-- Add more experiences or internships -->
+    </section>
+
+    <section id="skills" class="resume-section">
+      <h2>Technical Skills</h2>
+      <ul class="skills-grid">
+        <li>HTML & CSS</li>
+        <li>JavaScript / jQuery</li>
+        <li>Python</li>
+        <li>C</li>
+        <li>SQL</li>
+        <li>Git / GitHub</li>
+      </ul>
+    </section>
+
+    <section id="achievements" class="resume-section">
+      <h2>Achievements</h2>
+      <ul>
+        <li>List any certificates, competitions, or paper presentations.</li>
+      </ul>
+    </section>
+
+    <section id="hobbies" class="resume-section">
+      <h2>Hobbies & Interests</h2>
+      <p>Competitive programming, reading technical blogs, learning ML basics.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year2"></span> YOUR NAME</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

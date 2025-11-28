@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — YOUR NAME</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">YOUR NAME</a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="resume.html">Resume</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+      <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Contact</h1>
+    <p>If you'd like to reach out, use the form below or email me at <a href="mailto:youremail@example.com">youremail@example.com</a>.</p>
+
+    <form id="contactForm" class="contact-form" action="#" method="post" onsubmit="return false;">
+      <label>
+        Name
+        <input type="text" id="name" required placeholder="Your name">
+      </label>
+      <label>
+        Email
+        <input type="email" id="email" required placeholder="you@example.com">
+      </label>
+      <label>
+        Message
+        <textarea id="message" rows="5" required placeholder="Write your message..."></textarea>
+      </label>
+      <button type="submit" class="btn">Send Message</button>
+      <p id="formMsg" class="muted" aria-live="polite"></p>
+    </form>
+
+    <section class="socials">
+      <h2>Social</h2>
+      <p>
+        <a href="#" target="_blank">GitHub</a> •
+        <a href="#" target="_blank">LinkedIn</a> •
+        <a href="#" target="_blank">Instagram</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year4"></span> YOUR NAME</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
